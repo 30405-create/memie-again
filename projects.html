@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงานและโครงงาน | Portfolio ณัฐธิดา ใจดี</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { sans: ['Prompt', 'sans-serif'] },
+    colors: {
+      sky2: { 50:'#EEF5F9', 100:'#DCEAF2', 200:'#C3DBE8', 300:'#A9CBE0', 400:'#8DB6D0', 500:'#6F9FBC', 600:'#55849F', 700:'#456B82' },
+      cream: { 50:'#FBF8F1', 100:'#F5EFE0', 200:'#EBE3CE', 300:'#DDD2B6' },
+      ink: '#34434D'
+    }
+  } }
+}
+</script>
+</head>
+<body class="bg-cream-50 text-ink font-sans antialiased">
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur border-b border-cream-200">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-sky2-700 text-lg">ณัฐธิดา<span class="text-ink/50 font-light"> Portfolio</span></a>
+    <ul class="hidden md:flex gap-1 text-sm">
+      <li><a href="index.html" class="px-4 py-2 rounded-full text-ink/70 hover:bg-sky2-100">หน้าแรก</a></li>
+      <li><a href="about.html" class="px-4 py-2 rounded-full text-ink/70 hover:bg-sky2-100">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="px-4 py-2 rounded-full bg-sky2-300 text-ink font-medium">ผลงาน</a></li>
+      <li><a href="activities.html" class="px-4 py-2 rounded-full text-ink/70 hover:bg-sky2-100">กิจกรรม &amp; เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="px-4 py-2 rounded-full text-ink/70 hover:bg-sky2-100">ติดต่อ</a></li>
+    </ul>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-sky2-100" aria-label="เมนู">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+  <ul id="mobileMenu" class="hidden md:hidden px-5 pb-4 space-y-1 text-sm">
+    <li><a href="index.html" class="block px-4 py-2 rounded-full hover:bg-sky2-100">หน้าแรก</a></li>
+    <li><a href="about.html" class="block px-4 py-2 rounded-full hover:bg-sky2-100">ประวัติส่วนตัว</a></li>
+    <li><a href="projects.html" class="block px-4 py-2 rounded-full bg-sky2-300 font-medium">ผลงาน</a></li>
+    <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-sky2-100">กิจกรรม &amp; เกียรติบัตร</a></li>
+    <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-sky2-100">ติดต่อ</a></li>
+  </ul>
+</header>
+
+<main>
+  <section class="bg-gradient-to-b from-sky2-100 to-cream-50">
+    <div class="max-w-6xl mx-auto px-5 py-14">
+      <h1 class="text-3xl md:text-4xl font-semibold">ผลงานและโครงงาน</h1>
+      <p class="text-ink/65 mt-2">คลิก "ดูรายละเอียด" เพื่อดูภาพขนาดใหญ่และข้อมูลเพิ่มเติม</p>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-5 pb-16">
+    <!-- ปุ่มกรองหมวดหมู่ -->
+    <div class="flex flex-wrap gap-2 mb-8" id="filters">
+      <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm bg-sky2-500 text-white">ทั้งหมด</button>
+      <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm bg-cream-100 border border-cream-300 hover:bg-cream-200">วิชาการ</button>
+      <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm bg-cream-100 border border-cream-300 hover:bg-cream-200">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- ผลงาน 1 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="academic">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project-1.jpg -->
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="เครื่องกรองน้ำ" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-sky2-100 text-sky2-700">วิชาการ</span>
+          <h3 class="card-title font-medium mt-3">เครื่องกรองน้ำจากวัสดุธรรมชาติ</h3>
+          <p class="text-sm text-ink/65 mt-2">โครงงานวิทยาศาสตร์ระดับชาติ ปี 2567</p>
+          <div class="card-detail hidden">ศึกษาประสิทธิภาพการกรองน้ำด้วยถ่านกัมมันต์ ทราย และกรวด จากวัสดุเหลือใช้ในท้องถิ่น ทดลองวัดค่า pH ความขุ่น และปริมาณตะกอนก่อน-หลังกรอง ผลการทดลองพบว่าลดความขุ่นได้ 85% ต้นทุนต่อเครื่องไม่เกิน 300 บาท และนำไปติดตั้งใช้งานจริงที่โรงเรียนในชุมชน</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- ผลงาน 2 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="academic">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project-2.jpg -->
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="แอปจัดการเวลา" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-sky2-100 text-sky2-700">วิชาการ</span>
+          <h3 class="card-title font-medium mt-3">เว็บแอปจัดการเวลาอ่านหนังสือ</h3>
+          <p class="text-sm text-ink/65 mt-2">พัฒนาด้วย HTML, JavaScript และ Firebase</p>
+          <div class="card-detail hidden">เว็บแอปพลิเคชันที่ช่วยนักเรียนวางตารางอ่านหนังสือตามวันสอบ มีระบบแจ้งเตือน สถิติเวลาอ่าน และ Pomodoro Timer ทดลองใช้กับเพื่อนร่วมชั้น 40 คน พบว่าเวลาอ่านหนังสือเฉลี่ยเพิ่มขึ้น 30%</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- ผลงาน 3 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="academic">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project-3.jpg -->
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="หุ่นยนต์" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-sky2-100 text-sky2-700">วิชาการ</span>
+          <h3 class="card-title font-medium mt-3">หุ่นยนต์เก็บขยะอัตโนมัติ</h3>
+          <p class="text-sm text-ink/65 mt-2">ชมรมหุ่นยนต์ · Arduino + เซนเซอร์</p>
+          <div class="card-detail hidden">ออกแบบหุ่นยนต์ต้นแบบที่ใช้เซนเซอร์อัลตราโซนิกหลบสิ่งกีดขวางและตรวจจับขยะบนพื้น ควบคุมด้วยบอร์ด Arduino เข้าร่วมการแข่งขันหุ่นยนต์ระดับจังหวัดและได้รับรางวัลชมเชย</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- ผลงาน 4 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="academic">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project-4.jpg -->
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="วิเคราะห์ข้อมูล" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-sky2-100 text-sky2-700">วิชาการ</span>
+          <h3 class="card-title font-medium mt-3">วิเคราะห์ข้อมูลคุณภาพอากาศ PM2.5</h3>
+          <p class="text-sm text-ink/65 mt-2">โครงงานสถิติและวิทยาการข้อมูล</p>
+          <div class="card-detail hidden">รวบรวมข้อมูลค่า PM2.5 ย้อนหลัง 2 ปีจากสถานีตรวจวัดในจังหวัด วิเคราะห์แนวโน้มรายเดือนด้วย Python (Pandas, Matplotlib) และนำเสนอเป็นแดชบอร์ดเพื่อเตือนภัยนักเรียนในช่วงฝุ่นสูง</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- ผลงาน 5 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="creative">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project-5.jpg -->
+        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="ห้องสมุดเคลื่อนที่" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-cream-200 text-ink/80">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="card-title font-medium mt-3">โครงการห้องสมุดเคลื่อนที่</h3>
+          <p class="text-sm text-ink/65 mt-2">จิตอาสาพัฒนาการอ่านของเด็กในชุมชน</p>
+          <div class="card-detail hidden">ริเริ่มโครงการรับบริจาคหนังสือกว่า 500 เล่ม จัดกิจกรรมอ่านนิทานและสอนการบ้านให้เด็กประถมใน 3 หมู่บ้าน ทุกเสาร์-อาทิตย์เป็นเวลา 6 เดือน พร้อมสร้างทีมอาสาสมัครนักเรียน 20 คน</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- ผลงาน 6 -->
+      <article class="project-card bg-white/70 border border-cream-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition" data-cat="creative">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project-6.jpg -->
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="สมุดบันทึกและงานเขียน" class="card-img w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-2 py-1 rounded-full bg-cream-200 text-ink/80">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="card-title font-medium mt-3">นิตยสารโรงเรียน "Sky Notes"</h3>
+          <p class="text-sm text-ink/65 mt-2">บรรณาธิการและผู้ออกแบบ</p>
+          <div class="card-detail hidden">รับหน้าที่บรรณาธิการนิตยสารโรงเรียน วางโครงเรื่อง เขียนบทความ และออกแบบเลย์เอาต์ด้วย Canva เผยแพร่ทั้งรูปแบบเล่มและออนไลน์ 3 ฉบับต่อปีการศึกษา มียอดอ่านออนไลน์กว่า 2,000 ครั้ง</div>
+          <button class="detail-btn mt-4 text-sm text-sky2-700 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<!-- ================= MODAL ================= -->
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/60">
+  <div class="bg-cream-50 rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative">
+    <button id="modalClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-xl leading-none" aria-label="ปิด">&times;</button>
+    <!-- รูปขนาดใหญ่ในหน้าต่าง Popup จะใช้รูปเดียวกับการ์ดโดยอัตโนมัติ -->
+    <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-3xl">
+    <div class="p-6 md:p-8">
+      <h3 id="modalTitle" class="text-2xl font-semibold"></h3>
+      <p id="modalText" class="mt-4 text-ink/75 leading-relaxed"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-sky2-100 border-t border-sky2-200">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid sm:grid-cols-3 gap-6 text-sm">
+    <div>
+      <p class="font-semibold text-sky2-700">ณัฐธิดา ใจดี</p>
+      <p class="text-ink/70 mt-2">Portfolio เพื่อยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย (TCAS)</p>
+    </div>
+    <ul class="space-y-1 text-ink/75">
+      <li><a href="index.html" class="hover:underline">หน้าแรก</a></li>
+      <li><a href="about.html" class="hover:underline">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="hover:underline">ผลงาน</a></li>
+      <li><a href="activities.html" class="hover:underline">กิจกรรม &amp; เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="hover:underline">ติดต่อ</a></li>
+    </ul>
+    <div class="text-ink/75">
+      <p>✉ natthida.sample@email.com</p>
+      <p class="mt-1">☎ 081-234-5678</p>
+    </div>
+  </div>
+  <div class="border-t border-sky2-200 text-center text-xs text-ink/60 py-4">© 2026 ณัฐธิดา ใจดี. สงวนลิขสิทธิ์</div>
+</footer>
+
+<script>
+  document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+  // ---------- กรองผลงาน ----------
+  const btns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.project-card');
+  btns.forEach(btn => btn.addEventListener('click', () => {
+    const f = btn.dataset.filter;
+    btns.forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('bg-sky2-500', on); b.classList.toggle('text-white', on);
+      b.classList.toggle('bg-cream-100', !on); b.classList.toggle('border', !on);
+    });
+    cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+  }));
+
+  // ---------- Modal ----------
+  const modal = document.getElementById('modal');
+  const openModal = (card) => {
+    const img = card.querySelector('.card-img');
+    document.getElementById('modalImg').src = img.src.replace('w=800', 'w=1400');
+    document.getElementById('modalImg').alt = img.alt;
+    document.getElementById('modalTitle').textContent = card.querySelector('.card-title').textContent;
+    document.getElementById('modalText').textContent = card.querySelector('.card-detail').textContent;
+    modal.classList.remove('hidden'); modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  };
+  const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); document.body.style.overflow = ''; };
+  cards.forEach(c => c.querySelector('.detail-btn').addEventListener('click', () => openModal(c)));
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  // ---------- สำรองรูปภาพ ----------
+  const fb = (i) => { if (!i.dataset.fb) { i.dataset.fb = 1; i.src = 'https://placehold.co/800x600/C3DBE8/456B82?text=Image'; } };
+  document.querySelectorAll('img').forEach(i => { i.addEventListener('error', () => fb(i)); if (i.complete && i.naturalWidth === 0) fb(i); });
+</script>
+</body>
+</html>
